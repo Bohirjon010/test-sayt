@@ -286,6 +286,9 @@
   @media(max-width:540px){ .options-grid{grid-template-columns:1fr;} }
 
   .option-field { display:flex; gap:10px; align-items:center; }
+  .option-field input:focus{
+ outline: none;
+  }
   .option-label {
     width:28px; height:28px; flex-shrink:0;
     display:flex; align-items:center; justify-content:center;
@@ -306,7 +309,7 @@
     background:var(--surface2); border:1.5px solid var(--border);
     border-radius:10px; color:var(--text);
     font-family:'DM Sans',sans-serif; font-size:.92rem; outline:none;
-    transition:border-color .2s;
+    transition:0.2s;
     cursor:pointer;
   }
   .correct-select-wrap select:focus {
@@ -652,7 +655,7 @@
         <div class="options-grid">
           <div class="option-field">
             <span class="option-label a">A</span>
-            <input type="text" id="opt-a" placeholder="A variant">
+            <input type="text" id="opt-a"  placeholder="A variant">
           </div>
           <div class="option-field">
             <span class="option-label b">B</span>
